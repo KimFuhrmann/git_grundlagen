@@ -1,0 +1,24 @@
+einzelne Dateien vor dem commit zurücksetzen:
+
+	git restore <dateiname> -> bringt die Datei auf den Stand des vorherigen commits
+	git restore . -> macht alle  Änderungen rückgängig
+
+
+git add wurde durchgeführt (aber noch kein commit):
+
+	zunächst die Datei/en aus der Staging-Area zurück holen:
+		git restore --staged <dateiname> -> einzelne Datei
+		git restore --staged . -> alle Dateien
+	
+	im Anschluss (falls gewünscht) restore verwenden
+	
+	
+eine Datei wurde gelöscht aber noch nicht commited:
+	
+	git restore <dateiname>
+	
+	
+komplett auf den letzten commit zurück gehen:
+	
+	git restore --staged .
+	git restore .
